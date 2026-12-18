@@ -65,3 +65,7 @@ Every push to `main` builds and deploys to GitHub Pages (`.github/workflows/depl
 - Other apps already use the name "Dayline". Use a qualifier in stores, e.g. "Dayline: Autism Care Log", and check trademarks before buying a domain.
 
 Not a medical device. Not medical advice.
+
+## Licence
+
+MIT: see [LICENSE](LICENSE).
